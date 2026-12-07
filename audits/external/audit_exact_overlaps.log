@@ -1,0 +1,17 @@
+Sieving primes up to 10^9, odds only
+primes 50847534 999999937
+T1_val_Y T2_val_Y 6
+T1_val_Y T3_val_X 2996
+T1_val_Y T3_val_Y 2118
+T1_val_Y T6_val_X 1591
+T1_val_Y T6_val_Y 1124
+T1_val_Y T6_val_Z 918
+T2_val_Y T3_val_X 72
+T2_val_Y T3_val_Y 46
+T2_val_Y T6_val_X 41
+T2_val_Y T6_val_Y 25
+T2_val_Y T6_val_Z 20
+T3_val_X T5_val_Y 111008
+T3_val_Y T6_val_Z 27777778
+T4_val_Y T5_val_Y 722174
+positive intersections 14 of 70

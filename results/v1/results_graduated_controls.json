@@ -1,0 +1,78 @@
+{
+  "seed": 20261207,
+  "note": "single realization per fraction level, not a repeated-trial power curve",
+  "results": [
+    {
+      "fraction_injected": 0.0,
+      "n_injected_pairs": 0,
+      "I_corrected_disc_bits": -2.7047795469675285e-08,
+      "I_corrected_val_bits": 7.203074169977603e-07,
+      "chi2_stat": 93.65540876181197,
+      "p_value": 0.15900870523328667,
+      "detected_single_run": false
+    },
+    {
+      "fraction_injected": 0.0001,
+      "n_injected_pairs": 2542,
+      "I_corrected_disc_bits": 2.0122407626675732e-07,
+      "I_corrected_val_bits": 8.544022844275569e-07,
+      "chi2_stat": 96.0160959698647,
+      "p_value": 0.12190642338758068,
+      "detected_single_run": false
+    },
+    {
+      "fraction_injected": 0.001,
+      "n_injected_pairs": 25424,
+      "I_corrected_disc_bits": 8.15025190404158e-06,
+      "I_corrected_val_bits": 8.297683709562614e-06,
+      "chi2_stat": 227.53042523399296,
+      "p_value": 7.546681005227543e-16,
+      "detected_single_run": true
+    },
+    {
+      "fraction_injected": 0.01,
+      "n_injected_pairs": 254238,
+      "I_corrected_disc_bits": 0.000641761639534179,
+      "I_corrected_val_bits": 0.0006471790751681973,
+      "chi2_stat": 11787.060502062744,
+      "p_value": 0.0,
+      "detected_single_run": true
+    },
+    {
+      "fraction_injected": 0.05,
+      "n_injected_pairs": 1271188,
+      "I_corrected_disc_bits": 0.014542499303449075,
+      "I_corrected_val_bits": 0.014504058073071535,
+      "chi2_stat": 287070.8910716776,
+      "p_value": 0.0,
+      "detected_single_run": true
+    },
+    {
+      "fraction_injected": 0.1,
+      "n_injected_pairs": 2542377,
+      "I_corrected_disc_bits": 0.0529469157509194,
+      "I_corrected_val_bits": 0.05284922358618828,
+      "chi2_stat": 1144897.6613092679,
+      "p_value": 0.0,
+      "detected_single_run": true
+    },
+    {
+      "fraction_injected": 0.5,
+      "n_injected_pairs": 12711884,
+      "I_corrected_disc_bits": 0.9023237434598099,
+      "I_corrected_val_bits": 0.9034825103324317,
+      "chi2_stat": 28631012.50334407,
+      "p_value": 0.0,
+      "detected_single_run": true
+    },
+    {
+      "fraction_injected": 1.0,
+      "n_injected_pairs": 25423767,
+      "I_corrected_disc_bits": 3.3219228149583095,
+      "I_corrected_val_bits": 3.3219225026129715,
+      "chi2_stat": 114406956.0,
+      "p_value": 0.0,
+      "detected_single_run": true
+    }
+  ]
+}

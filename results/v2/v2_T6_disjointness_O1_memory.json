@@ -1,0 +1,10 @@
+{
+  "B6": 333333333,
+  "A6": 222222222,
+  "candidates": 111111111,
+  "cond_n_vs_2n": true,
+  "cond_2n_vs_3n": true,
+  "cond_3n_in_range": true,
+  "all_passed": true,
+  "note": "supersedes the set-based verification in v2_step2_T6_design_and_calibration.py for reproducibility on constrained hardware (audit A-05); does not change A6/B6/candidates"
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Hash-verification status of reports/RESULTS_V2.md. Updated after the external audit's evidence package (pi_second_audit_evidence.zip) supplied a byte-verified recovered copy of the original frozen file, closing A-08.",
+  "file": "reports/RESULTS_V2.md",
+  "expected_sha256_from_MANIFEST_V2_FINAL": "32ea7326c34c7444b49947e254cf2fd4d01a367777ab9ce055fcdfa2ce641d44",
+  "current_sha256": "32ea7326c34c7444b49947e254cf2fd4d01a367777ab9ce055fcdfa2ce641d44",
+  "matches_historical_freeze": true,
+  "history": [
+    "First audit-response round: a pointer note to AUDIT_ADDENDUM_V2.md was added at the top of this file and an A-04 paragraph was edited in Section 5, breaking the hash match with MANIFEST_V2_FINAL.json.",
+    "Second audit-response round: the top pointer note was reverted exactly, but the Section 5 edit could not be undone (no backup of the pre-edit text existed in this working repository), leaving a known, documented mismatch.",
+    "Third round: the external audit's evidence package (pi_second_audit_evidence.zip) included historical_v2/reports/RESULTS_V2.md, recovered from the first published 45-file ZIP. Its SHA-256 was verified against the package's own SHA256SUMS.txt AND independently against the hash already recorded in manifests/MANIFEST_V2_FINAL.json before use. The file was replaced with this byte-exact recovered copy, fully restoring the historical hash match."
+  ],
+  "note_on_A04_power_figures": "The restored original Section 5 cites 944/1000 (94.4%, 3000 multinomial replicates) for T6's planted-interaction power check, attributed to an external audit without an accompanying script at the time. The newly-received audit_pi_repository.py, run on the original 45-file ZIP, reports 952/1000 (95.2%, 1000 replicates per scenario) for the modular/triple-interaction scenario -- close in order of magnitude but not the same run or parametrization. See AUDIT_ADDENDUM_V2.md A-04 for the full discussion; the historical 94.4% figure is not claimed to be validated by the new script, which is cited separately with its own exact figure."
+}

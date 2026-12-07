@@ -1,0 +1,17 @@
+{
+  "N_val_T2": 495,
+  "N_perm": 20000,
+  "N_null_trials": 1000,
+  "seed": 20261207,
+  "empirical_type1_error": 0.006,
+  "nominal_alpha": 0.01,
+  "binomial_SE": 0.003146426544510455,
+  "within_2SE_of_nominal": true,
+  "example_p_values_first5": [
+    0.6390680465976701,
+    0.48922553872306385,
+    0.671616419179041,
+    0.12059397030148493,
+    0.4679766011699415
+  ]
+}

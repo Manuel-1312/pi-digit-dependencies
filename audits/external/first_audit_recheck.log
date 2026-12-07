@@ -1,0 +1,31 @@
+General manifest: 45 of 45 verified
+MANIFEST_V1_FREEZE.json 13 / 15 absent ['pi-billion.md5', 'pi-billion.txt']
+MANIFEST_V2_PREREG.json 13 / 13 absent []
+MANIFEST_V2_FINAL.json 24 / 24 absent []
+NumPy 2.3.5 SciPy 1.17.0
+T1 N 15723 chi2 91.50971349531783 asymptotic p 0.19923541661889477 MI corrected 0.0005049196734148455
+T2 N 495 chi2 78.15023515032757 asymptotic p 0.5690734703873809 MI corrected 0.00469008458540035
+T3 N 125000000 chi2 77.37032360911968 asymptotic p 0.5936491110411499 MI corrected -2.091653388297306e-08
+T4 N 12711884 chi2 87.4789389874971 asymptotic p 0.29180105485786695 MI corrected 3.680761632978091e-07
+T5 N 1514666 chi2 76.22884077725784 asymptotic p 0.6292287115410707 MI corrected -2.2835489248287805e-06
+T4 equals E1 on all common stored fields
+T2 stored permutation p 0.5774211289435528 implied exceedances 11548
+T2 calibration rejections [(0.01, 6), (0.002, 1)]
+T2 6/1000 exact CI 0.002204982485151377 0.013013423270974496
+T6 p recalculated 0.772571341218115
+Holm T1 0.9961770830944738
+Holm T2 1
+Holm T3 1
+Holm T5 1
+Holm T6 1
+Power thresholds: df 81 critical 122.50727139158944 lambda 75.34547961251026
+N 15723 f percent 2.307488997614408
+N 495 f percent 13.004832013366046
+N 125000000 f percent 0.02587928894996241
+N 1514666 f percent 0.235097985476687
+Power thresholds: df 729 critical 843.7640526395063 lambda 190.94015650708906
+N 55555556 f percent 0.06179646510595373
+T5 count 3048955 boundary values 3048833 3049841
+T6 simulation uniform mean 728.488830635708 rejections 4 maxerr 3.4924596548080444e-10 maxiter 5
+T6 simulation pair mean 730.9013144787373 rejections 4 maxerr 6.984919309616089e-10 maxiter 85
+T6 simulation modular mean 918.9865707984853 rejections 952 maxerr 3.4924596548080444e-10 maxiter 5

@@ -1,0 +1,9 @@
+{
+  "A_diagnosis": {
+    "fraction_n_prime_in_test_range": 0.05735857318075641,
+    "predicted_MI_mixture_model_bits": 2.8650374060390598,
+    "originally_observed_MI_bits": 2.86844597,
+    "clean_rebuilt_positive_control_MI_bits": 3.321925225851151,
+    "theoretical_max_log2_10": 3.321928094887362
+  }
+}

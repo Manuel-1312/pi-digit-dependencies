@@ -1,0 +1,11 @@
+{
+  "converged": true,
+  "iterations": 4,
+  "margin_error_XY": 2.3283064365386963e-10,
+  "margin_error_XZ": 2.3283064365386963e-10,
+  "margin_error_YZ": 2.3283064365386963e-10,
+  "G2": 700.1834438712619,
+  "df": 729,
+  "p_value": 0.772571341218115,
+  "matches_original_report": true
+}

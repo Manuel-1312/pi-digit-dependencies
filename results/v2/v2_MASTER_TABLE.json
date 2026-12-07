@@ -1,0 +1,83 @@
+{
+  "T1": {
+    "transform": "n^2",
+    "N_val": 15723,
+    "statistic": "chi2",
+    "value": 91.50971349531783,
+    "df": 81,
+    "p_original": 0.19923541661889477,
+    "I_corr_val_bits": 0.0005049196734147397,
+    "holm_rank": 1,
+    "holm_threshold": 0.002,
+    "holm_adjusted_p": 0.9961770830944738,
+    "rejected_H0": false
+  },
+  "T2": {
+    "transform": "n^3",
+    "N_val": 495,
+    "statistic": "permutation (chi2_obs)",
+    "value": 78.15023515032757,
+    "df": null,
+    "p_original": 0.5774211289435528,
+    "I_corr_val_bits": 0.004690084585400572,
+    "asymptotic_chi2_p_informational": 0.5690734703873809,
+    "holm_rank": 2,
+    "holm_threshold": 0.0025,
+    "holm_adjusted_p": 1.0,
+    "rejected_H0": false
+  },
+  "T3": {
+    "transform": "2n",
+    "N_val": 125000000,
+    "statistic": "chi2",
+    "value": 77.37032360911968,
+    "df": 81,
+    "p_original": 0.5936491110411499,
+    "I_corr_val_bits": -2.091653403517461e-08,
+    "holm_rank": 3,
+    "holm_threshold": 0.0033333333333333335,
+    "holm_adjusted_p": 1.0,
+    "rejected_H0": false
+  },
+  "T5": {
+    "transform": "p_{p_n}",
+    "N_val": 1514666,
+    "statistic": "chi2",
+    "value": 76.22884077725784,
+    "df": 81,
+    "p_original": 0.6292287115410707,
+    "I_corr_val_bits": -2.283548924848113e-06,
+    "holm_rank": 4,
+    "holm_threshold": 0.005,
+    "holm_adjusted_p": 1.0,
+    "rejected_H0": false
+  },
+  "T6": {
+    "transform": "(d_n,d_2n,d_3n)",
+    "N_val": 55555556,
+    "statistic": "G2 (log-linear, IPF)",
+    "value": 700.1834438712619,
+    "df": 729,
+    "p_original": 0.772571341218115,
+    "I_corr_val_bits": null,
+    "holm_rank": 5,
+    "holm_threshold": 0.01,
+    "holm_adjusted_p": 1.0,
+    "rejected_H0": false
+  },
+  "T4_reproduction": {
+    "transform": "p_n (= v1.0 E1)",
+    "N_val": 12711884,
+    "statistic": "chi2",
+    "value": 87.4789389874971,
+    "df": 81,
+    "p_original": 0.29180105485786695,
+    "I_corr_val_bits": 3.680761632689846e-07,
+    "matches_v1_exactly": true,
+    "holm_rank": null,
+    "holm_threshold": null,
+    "holm_adjusted_p": null,
+    "rejected_H0": false,
+    "note": "excluded from confirmatory family (reproduction only)"
+  }
+}

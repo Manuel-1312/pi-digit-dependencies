@@ -1,0 +1,30 @@
+{
+  "chacha20_control": {
+    "E1": {
+      "I_corrected_disc_bits": -2.7047795469675285e-08,
+      "I_corrected_val_bits": 7.203074169977603e-07,
+      "chi2_stat": 93.65540876181197,
+      "df": 81,
+      "p_value": 0.15900870523328667
+    },
+    "E2": {
+      "max_run_0": 9,
+      "max_run_9": 8,
+      "R_max": 9
+    }
+  },
+  "positive_control": {
+    "E1": {
+      "I_corrected_disc_bits": 2.861454994894026,
+      "I_corrected_val_bits": 2.8684459713336574,
+      "chi2_stat": 101769711.04200962,
+      "df": 81,
+      "p_value": 0.0
+    },
+    "E2": {
+      "max_run_0": 9,
+      "max_run_9": 9,
+      "R_max": 9
+    }
+  }
+}

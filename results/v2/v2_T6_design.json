@@ -1,0 +1,22 @@
+{
+  "T6_design": {
+    "B_max": 333333333,
+    "A_threshold": 222222222,
+    "candidates": 111111111,
+    "disjointness_verified": true
+  },
+  "T6_synthetic_control": {
+    "M_samples": 5000000,
+    "I_XY_bits": 9.506105854836656e-07,
+    "I_XZ_bits": 8.08415234811387e-07,
+    "I_YZ_bits": -6.927996358094594e-07,
+    "H_Z_bits": 3.3219261639175,
+    "H_Z_given_XY_bits": 0.0,
+    "I_Z_given_XY_bits": 3.3219261639175
+  },
+  "loglinear_df": {
+    "K": 10,
+    "df_saturated": 999,
+    "df_3way_interaction_contrast": 729
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "generated_at_utc": "2026-12-07T14:57:38.154153Z",
+  "files": {
+    "PREREGISTRATION_V2.md": "bd91fdd3a5fbda84cf55ece1f1317e47ef3788b39c5bc510ac2fc95cd0b31dd1",
+    "v2_step1_index_design_v2.py": "a44892a295097ef3ca7afc2c17dff4628296de392b7ed8213c9020ae78183e85",
+    "v2_step2_T6_design_and_calibration.py": "5641dcf842ab6b616baaefa8c9da743a65ed1ff638ffc90f52b77ef7be7c33c8",
+    "v2_step3_T2_permutation_calibration.py": "ff16b7f41c6b18a51fc776043bda0925922e1373b64c630a6d2c579e7e280a6b",
+    "v2_step4_loglinear_IPF_validation.py": "c22e5f0bb8b1f7ea60ec85b225b98eeb270217b1166573e94d1d5b6373c5317d",
+    "v2_step5_null_bias_scaling_check.py": "73106286b17086c3b5e801613f8ebad3bace8bd9b9f9596a67e6cdfa9180c118",
+    "v2_audit_verification.py": "5342940154ce514e9ca5bb32c16fc66aacdeb7bbd21c10cd9d38ed171e4a6412",
+    "v2_T1_T5_design.json": "9929a1b17733274dc92244bebc1ee7c56897608275ba12ab23e19dacdd906490",
+    "v2_T6_design.json": "ab9115b78d2524c364c93a991a7a3f0d71055fb069198e57691f8d1703d2011d",
+    "v2_T2_permutation_calibration.json": "f579f4837cfaffca70ec32b2aff7698edb43d753afb6661dce31edff4ba6053a",
+    "v2_T6_loglinear_IPF_validation.json": "d968542ba636c38ca84b6f01e8b1264afb4539c52fec49c80c0fcd8ee67a1956",
+    "v2_null_bias_scaling.json": "6141ee25fa7b6501e0462e1f32da7f7362b9e9ab5b55f8f854b9f405ca7e3c49",
+    "v2_audit_verification.json": "d9efb261932708b25269ed3b3bfafd79507015fa8407eff08aa660cad376bffc"
+  }
+}

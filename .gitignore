@@ -1,0 +1,24 @@
+# Large regenerable data files -- see data/SOURCE.md for how to obtain/regenerate them.
+# (Deliberately NOT a blanket *.npy rule: the small raw-data exports under
+# results/v2/ -- T6_observed_*.npy, T2_validation_*.npy, T2_permutation_stats.npy --
+# are checked in on purpose, per audit addendum A-03.)
+pi-billion.txt
+pi-billion.md5
+pi_digits.npy
+primes.npy
+chacha_digits.npy
+champernowne_digits.npy
+thue_morse.npy
+tm_squares.npy
+positive_digits.npy
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

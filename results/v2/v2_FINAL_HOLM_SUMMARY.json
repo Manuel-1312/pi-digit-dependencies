@@ -1,0 +1,49 @@
+{
+  "alpha_FWER": 0.01,
+  "confirmatory_family": [
+    "T1",
+    "T2",
+    "T3",
+    "T5",
+    "T6"
+  ],
+  "n_tests": 5,
+  "ordered_decisions": {
+    "T1": {
+      "p_value": 0.19923541661889477,
+      "rank": 1,
+      "holm_threshold": 0.002,
+      "rejected_H0": false
+    },
+    "T2": {
+      "p_value": 0.5774211289435528,
+      "rank": 2,
+      "holm_threshold": 0.0025,
+      "rejected_H0": false
+    },
+    "T3": {
+      "p_value": 0.5936491110411499,
+      "rank": 3,
+      "holm_threshold": 0.0033333333333333335,
+      "rejected_H0": false
+    },
+    "T5": {
+      "p_value": 0.6292287115410707,
+      "rank": 4,
+      "holm_threshold": 0.005,
+      "rejected_H0": false
+    },
+    "T6": {
+      "p_value": 0.772571341218115,
+      "rank": 5,
+      "holm_threshold": 0.01,
+      "rejected_H0": false
+    }
+  },
+  "any_rejection": false,
+  "T4_reproduction_check": {
+    "p_value": 0.29180105485786695,
+    "matches_v1_exactly": true,
+    "note": "excluded from Holm family; computational reproduction of v1.0 only"
+  }
+}

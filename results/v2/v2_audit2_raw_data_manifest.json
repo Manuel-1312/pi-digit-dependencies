@@ -1,0 +1,36 @@
+{
+  "T6_observed_discovery.npy": {
+    "shape": [
+      10,
+      10,
+      10
+    ],
+    "sum": 55555555
+  },
+  "T6_observed_validation.npy": {
+    "shape": [
+      10,
+      10,
+      10
+    ],
+    "sum": 55555556
+  },
+  "T2_validation_X.npy": {
+    "shape": [
+      495
+    ]
+  },
+  "T2_validation_Y.npy": {
+    "shape": [
+      495
+    ]
+  },
+  "T2_permutation_stats.npy": {
+    "shape": [
+      20000
+    ]
+  },
+  "T2_obs_stat": 78.15023515032757,
+  "T2_b": 11548,
+  "T2_p_value": 0.5774211289435528
+}

@@ -1,0 +1,58 @@
+{
+  "null_calibration": {
+    "N": 20000,
+    "n_trials": 300,
+    "mean_G2": 741.0885152234945,
+    "expected_mean_df": 729,
+    "var_G2": 1608.3748440810627,
+    "expected_var_2df": 1458,
+    "type1_rates": {
+      "alpha_0.010000": {
+        "critical_value": 820.7585124750289,
+        "empirical_rejection_rate": 0.02
+      },
+      "alpha_0.001667": {
+        "critical_value": 846.1659413380066,
+        "empirical_rejection_rate": 0.0033333333333333335
+      },
+      "alpha_0.002000": {
+        "critical_value": 843.7640526395063,
+        "empirical_rejection_rate": 0.0033333333333333335
+      }
+    }
+  },
+  "power_noncentrality_check": {
+    "0.002": {
+      "N": 200000,
+      "mean_G2_empirical": 734.3913995159586,
+      "mean_G2_analytic_df_plus_9Nf2": 736.2,
+      "lambda_analytic": 7.2,
+      "lambda_empirical_estimate": 5.391399515958597,
+      "ratio_empirical_to_analytic_lambda": 0.7488054883275829
+    },
+    "0.005": {
+      "N": 200000,
+      "mean_G2_empirical": 774.5244009350745,
+      "mean_G2_analytic_df_plus_9Nf2": 774.0,
+      "lambda_analytic": 45.0,
+      "lambda_empirical_estimate": 45.52440093507448,
+      "ratio_empirical_to_analytic_lambda": 1.0116533541127664
+    },
+    "0.01": {
+      "N": 200000,
+      "mean_G2_empirical": 907.9147044809602,
+      "mean_G2_analytic_df_plus_9Nf2": 909.0,
+      "lambda_analytic": 180.0,
+      "lambda_empirical_estimate": 178.91470448096015,
+      "ratio_empirical_to_analytic_lambda": 0.9939705804497786
+    },
+    "0.02": {
+      "N": 200000,
+      "mean_G2_empirical": 1405.9745959047439,
+      "mean_G2_analytic_df_plus_9Nf2": 1449.0,
+      "lambda_analytic": 720.0,
+      "lambda_empirical_estimate": 676.9745959047439,
+      "ratio_empirical_to_analytic_lambda": 0.9402424943121442
+    }
+  }
+}

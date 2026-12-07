@@ -1,0 +1,9 @@
+{
+  "step1_sieve_and_load.py": "8a4e2d1cae52f31cc18598f03eef2e45c94e0e05ef189c939f16b8f425a9a27a",
+  "step2_e1_e2_pi.py": "499a5a5c9c68095923bfbdd41fd60b3275a12c03621502caae10229fefde8e2b",
+  "step3_controls.py": "4bd2cbd96610fcc3fe6df734dbd937927b573a7c47de54aa8e0de24140b8ae67",
+  "step4_champernowne_thue_morse.py": "9d58b075a6faa7df2425845307d5c019f1618c65864faa583e3f77a656b9c7fb",
+  "pi-billion.txt_sha256": "f5b642520190fea7f15589a6dc2d364aa7dac4c70f8b02685ed75d3c4b64e03e",
+  "pi-billion.txt_md5_mit": "3901670f41a84174103bd6a8f07651c0",
+  "chacha20_seed_label": "pi-experiment-control-v1"
+}

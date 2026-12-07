@@ -1,0 +1,17 @@
+{
+  "TRACEABILITY_MANIFEST.json": "c59647f663109dff3ed99f1a17588eaff5d4f24a3d42f0e3e07f0f33706b3256",
+  "pi-billion.md5": "fa910083fd992302a1dc0565878506dd4af20ed8d85d0ba09761db231cd7a0db",
+  "pi-billion.txt": "f5b642520190fea7f15589a6dc2d364aa7dac4c70f8b02685ed75d3c4b64e03e",
+  "results_FINAL_ALL.json": "98b2166d1a76fdbe139e7956cd46985134c7bb6fbeac4c2e10aaed83336ebab7",
+  "results_audit_A.json": "06248213f30fd3ea4b0aab6fafac1e84afd44203f65bd9fc12d7f81b0b2aaf45",
+  "results_controls_part1.json": "31c166252fda9976fad92145e58ef794261b95eebb40bd39636fe64cc4cbe683",
+  "results_controls_part2.json": "b126915456e7f523423972d865e1dbe76f217ed43f9b28651bd1e6e5122993c4",
+  "results_graduated_controls.json": "245432506deb0166e84e4d44f356ec9def39ac31b8d703116f4004cd91d9635b",
+  "results_pi.json": "fe5c39542f54b4b08a15ee4871c16fb0e86674bf503dfd78fbde7f8539a45624",
+  "step1_sieve_and_load.py": "8a4e2d1cae52f31cc18598f03eef2e45c94e0e05ef189c939f16b8f425a9a27a",
+  "step2_e1_e2_pi.py": "499a5a5c9c68095923bfbdd41fd60b3275a12c03621502caae10229fefde8e2b",
+  "step3_controls.py": "4bd2cbd96610fcc3fe6df734dbd937927b573a7c47de54aa8e0de24140b8ae67",
+  "step4_champernowne_thue_morse.py": "9d58b075a6faa7df2425845307d5c019f1618c65864faa583e3f77a656b9c7fb",
+  "step5_audit_A.py": "dfdc86889d2e333242c784fad6ec24d9f4e3c65a64967ba92ffe1b40c2dc4ba0",
+  "step6_graduated_controls.py": "e0e35d281ff671c3be92afb8371667c7a0ab4b13a5967e2f4f632bfe02a74230"
+}

@@ -1,0 +1,31 @@
+{
+  "discovery": {
+    "n": 55555555,
+    "I_XY_corrected_bits": -1.292873944506897e-07,
+    "I_XZ_corrected_bits": 2.0333116941735443e-07,
+    "I_YZ_corrected_bits": 3.0069112985346346e-08,
+    "ipf_converged": true,
+    "ipf_iterations": 4,
+    "ipf_margin_max_abs_error_XY": 2.3283064365386963e-10,
+    "ipf_margin_max_abs_error_XZ": 2.3283064365386963e-10,
+    "ipf_margin_max_abs_error_YZ": 2.3283064365386963e-10,
+    "G2_stat": 727.2499725463015,
+    "df": 729,
+    "p_value": 0.5113301794593673
+  },
+  "validation": {
+    "n": 55555556,
+    "I_XY_corrected_bits": 2.0033453970138505e-07,
+    "I_XZ_corrected_bits": -3.8634712092701535e-07,
+    "I_YZ_corrected_bits": 1.3595491743463473e-07,
+    "ipf_converged": true,
+    "ipf_iterations": 4,
+    "ipf_margin_max_abs_error_XY": 2.3283064365386963e-10,
+    "ipf_margin_max_abs_error_XZ": 2.3283064365386963e-10,
+    "ipf_margin_max_abs_error_YZ": 2.3283064365386963e-10,
+    "G2_stat": 700.1834438712619,
+    "df": 729,
+    "p_value": 0.772571341218115
+  },
+  "note": "confirmatory statistic for T6 is G2 (log-linear, df=729) on validation only; discovery is exploratory"
+}

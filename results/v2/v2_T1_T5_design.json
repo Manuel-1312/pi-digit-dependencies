@@ -1,0 +1,33 @@
+{
+  "T1": {
+    "transform": "n^2",
+    "B_max": 31622,
+    "A_threshold": 177,
+    "candidates": 31445
+  },
+  "T2": {
+    "transform": "n^3",
+    "B_max": 1000,
+    "A_threshold": 10,
+    "candidates": 990
+  },
+  "T3": {
+    "transform": "2n",
+    "B_max": 500000000,
+    "A_threshold": 250000000,
+    "candidates": 250000000
+  },
+  "T4": {
+    "transform": "p_n",
+    "B_max": 50847534,
+    "A_threshold": 25423767,
+    "candidates": 25423767,
+    "note": "identical index construction to v1.0 E1; serves computational-reproduction check only, not independent statistical replication"
+  },
+  "T5": {
+    "transform": "p_{p_n}",
+    "B_max": 3048955,
+    "A_threshold": 19624,
+    "candidates": 3029331
+  }
+}

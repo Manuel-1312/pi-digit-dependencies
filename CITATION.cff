@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "pi-digit-dependencies: Arithmetic-Indexed Dependencies in the First Billion Decimal Digits of π"
+authors:
+  - family-names: "Sánchez"
+    given-names: "Manuel"
+    affiliation: "Independent Researcher, Spain"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"  # PENDIENTE: añadir si se dispone de uno
+date-released: "2026-12-07"
+version: "2.0.0"
+repository-code: "https://github.com/Manuel-1312/pi-digit-dependencies"  # PENDIENTE: confirmar tras publicar
+license: MIT
+keywords:
+  - pi
+  - digit normality
+  - mutual information
+  - arithmetic subsequences
+  - log-linear models
+  - reproducibility
