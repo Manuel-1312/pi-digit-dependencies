@@ -1,6 +1,6 @@
 {
   "manifest": "MANIFEST_REPO.json",
-  "description": "SHA-256 manifest of every file in the pi-digit-dependencies repository (post fourth audit-response round: A-01..A-08 plus third-round minor fixes).",
+  "description": "SHA-256 manifest of every file in the pi-digit-dependencies repository (post fourth audit-response round: A-01..A-08 plus third-round minor fixes; A-09/A-10 after publication).",
   "file_count": 80,
   "files": {
     ".gitignore": {
@@ -100,8 +100,8 @@
       "size_bytes": 16968
     },
     "reports/AUDIT_ADDENDUM_V2.md": {
-      "sha256": "cde19b9977a3c241f057f77d49f8d54ec7c2e80746afcd244f16fcaef6a53a96",
-      "size_bytes": 30050
+      "sha256": "e1c89765818f0dfa52ec49adb0567348e9fd6678fedb27d082da07b58ebd08fd",
+      "size_bytes": 30442
     },
     "reports/RESULTS_V2.md": {
       "sha256": "32ea7326c34c7444b49947e254cf2fd4d01a367777ab9ce055fcdfa2ce641d44",
