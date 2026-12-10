@@ -10,12 +10,13 @@ auditoría externa exhaustivas realizadas sobre el repositorio real
 (código, JSON, manifiestos, y en la tercera ronda un paquete de
 evidencias con scripts y logs reales recibido, verificado por hash y
 reejecutado de forma independiente) distribuido como archivo comprimido
-para revisión, no sobre resúmenes de chat. El repositorio no se ha
-publicado públicamente todavía (ver checklist de publicación en
-`README.md`).
+para revisión, no sobre resúmenes de chat. Cuando se redactaron A-01 a
+A-08 el repositorio aún no era público; se publicó en GitHub el 7 de
+diciembre de 2026 como `v2.0.0-rc.1`. A-09 y A-10 se añadieron después
+de esa publicación.
 
-Cada punto cita el hallazgo original de la auditoría (A-01 a A-08) y la
-acción tomada. A fecha de esta versión, **A-02, A-03, A-04, A-07 y A-08
+Cada punto cita el hallazgo original de la auditoría (A-01 a A-08, más
+A-09 y A-10 tras la publicación) y la acción tomada. A fecha de esta versión, **A-02, A-03, A-04, A-07 y A-08
 están resueltos**; A-01 tiene su cálculo corregido y verificado de forma
 exhaustiva (70/70 pares); A-05/A-06 tienen una solución funcional
 (`reproduce.py` ya no usa el script de memoria alta por defecto) con
@@ -429,6 +430,46 @@ cifra, p-valor, tabla o estadístico fue tocado en ningún momento de este
 proceso — solo se restauró el texto exacto que ya existía antes de la
 primera ronda de respuesta a la auditoría. `results/v2/v2_RESULTS_V2_hash_status.json`
 se actualiza para reflejar `matches_historical_freeze: true`.
+
+---
+
+## A-09 (importante, tras la publicación): 27 archivos no coincidían con `MANIFEST_REPO.json` en un clon de GitHub
+
+**Hallazgo:** en un clon limpio de `v2.0.0-rc.1`, 27 de los 80 archivos
+listados en `MANIFEST_REPO.json` tenían un SHA-256 distinto del
+registrado: los 26 JSON de `results/v1/`, `results/v2/` y `manifests/`,
+y el log `audits/external/second_audit_pi_rerun_by_repo_author.log`. En
+consecuencia, `python audits/external/second_audit_pi.py .`
+fallaba en su primera comprobación (`AssertionError` en la verificación
+del manifiesto). Los que también figuran en `manifests/MANIFEST_V1_FREEZE.json`,
+`MANIFEST_V2_PREREG.json` y `MANIFEST_V2_FINAL.json` tampoco coincidían
+con esos manifiestos.
+
+**Causa:** los hashes se calcularon en Windows sobre archivos con fin de
+línea CRLF, y esos 27 archivos se subieron con LF. El contenido es el
+mismo salvo el fin de línea: al convertir cada uno de LF a CRLF, su
+SHA-256 y su tamaño coinciden exactamente con los del manifiesto, sin
+excepción.
+
+**Acción tomada:** se restauraron los bytes originales (CRLF) de esos 27
+archivos. `.gitattributes` (`* -text`) impide que git vuelva a convertir
+los fines de línea. No cambió ningún valor, estadístico ni decisión.
+Verificación tras el cambio: 80/80 archivos coinciden con
+`MANIFEST_REPO.json`, y `second_audit_pi.py .` supera la comprobación del
+manifiesto y recalcula los mismos estadísticos de T1–T5. Las entradas de
+`README.md`, `CITATION.cff` y esta adenda en `MANIFEST_REPO.json` se
+actualizaron porque estos tres archivos se editaron en esta ronda.
+
+---
+
+## A-10 (menor): cifra de potencia mínima distinta entre documentos
+
+`reports/RESULTS_V2.md` §8 dice que la potencia del 95 % se alcanza con
+fracciones de inyección "de 0,024%–13%"; `README.md` y
+`manuscript/DRAFT.md` dicen 0,026 %. La cifra calculada para T3 en
+`manuscript/DRAFT.md` §3.3 es 0,025879 %, que se redondea a 0,026 %. La
+cifra correcta es 0,026 %. `RESULTS_V2.md` no se corrige porque está
+congelado por hash (ver A-08).
 
 ---
 
