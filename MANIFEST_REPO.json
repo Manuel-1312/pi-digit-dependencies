@@ -1,6 +1,6 @@
 {
   "manifest": "MANIFEST_REPO.json",
-  "description": "SHA-256 manifest of every file in the pi-digit-dependencies repository (post fourth audit-response round: A-01..A-08 plus third-round minor fixes).",
+  "description": "SHA-256 manifest of every file in the pi-digit-dependencies repository (post fourth audit-response round: A-01..A-08 plus third-round minor fixes; A-09/A-10 after publication).",
   "file_count": 80,
   "files": {
     ".gitignore": {
@@ -8,16 +8,16 @@
       "size_bytes": 556
     },
     "CITATION.cff": {
-      "sha256": "c33f25ab6f057fa69d5643d4385532337b755e980fc14091e34b34c5d58f5e51",
-      "size_bytes": 696
+      "sha256": "a9a8f8a83565b1a6062cd502e673fdc2aaea1d38dc5bca61140481c175c38a8b",
+      "size_bytes": 663
     },
     "LICENSE": {
       "sha256": "f42c53336fe84284a602fd1e585517bb3c793354bcc43db395e2245963d4bda2",
       "size_bytes": 1354
     },
     "README.md": {
-      "sha256": "ff48bacf08dbc53615c340f5a912aba4560af2b99e7416674816a685b992ff71",
-      "size_bytes": 10275
+      "sha256": "9270e92b8747f423f0ddaaca2e5723b5a777152ed64fddc07f44b8c3bfb4c36b",
+      "size_bytes": 10313
     },
     "audits/external/PATH_MAPPING.md": {
       "sha256": "190a6520458865b44d3bf45d2785c1e8d6667a87e12baec7494b9c758a70ceec",
@@ -100,8 +100,8 @@
       "size_bytes": 16968
     },
     "reports/AUDIT_ADDENDUM_V2.md": {
-      "sha256": "13d7ca3d6afa8cbe6c6e7cd890af32451bc8b18ff3afca023f3e0ca4a5dcfbb1",
-      "size_bytes": 27893
+      "sha256": "e1c89765818f0dfa52ec49adb0567348e9fd6678fedb27d082da07b58ebd08fd",
+      "size_bytes": 30442
     },
     "reports/RESULTS_V2.md": {
       "sha256": "32ea7326c34c7444b49947e254cf2fd4d01a367777ab9ce055fcdfa2ce641d44",

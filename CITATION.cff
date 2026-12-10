@@ -7,8 +7,8 @@ authors:
     affiliation: "Independent Researcher, Spain"
     # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"  # PENDIENTE: añadir si se dispone de uno
 date-released: "2026-12-07"
-version: "2.0.0"
-repository-code: "https://github.com/Manuel-1312/pi-digit-dependencies"  # PENDIENTE: confirmar tras publicar
+version: "2.0.0-rc.1"
+repository-code: "https://github.com/Manuel-1312/pi-digit-dependencies"
 license: MIT
 keywords:
   - pi

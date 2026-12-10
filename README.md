@@ -19,10 +19,10 @@ trazabilidad criptográfica de principio a fin.
 Ver `manuscript/DRAFT.md` para la redacción narrativa completa, o
 `reports/RESULTS_V2.md` / `results/v1/results_FINAL_ALL.json` para los
 resultados crudos. **Ver `reports/AUDIT_ADDENDUM_V2.md`** para las
-correcciones de descripción y reproducibilidad encontradas en dos rondas
-de auditoría externa sobre este repositorio de trabajo, que todavía no se
-ha publicado públicamente (ninguna corrección cambia los estadísticos,
-p-valores o decisiones ya reportados).
+correcciones de descripción y reproducibilidad encontradas en las rondas
+de auditoría externa (ninguna corrección cambia los estadísticos,
+p-valores o decisiones ya reportados). El repositorio es público en
+GitHub desde el 7 de diciembre de 2026 (versión `v2.0.0-rc.1`).
 
 ## Estructura del repositorio
 
@@ -77,7 +77,7 @@ pip install -r requirements.txt
 python reproduce.py /ruta/a/un/directorio/vacio
 ```
 
-`reproduce.py` descarga nada por sí mismo: coloca primero
+`reproduce.py` no descarga nada por sí mismo: coloca primero
 `pi-billion.txt` (fuente y SHA-256 en `data/SOURCE.md`) en ese directorio
 vacío; el script verifica el hash antes de ejecutar nada y luego corre
 todos los pasos de v1.0 y v2.0, en orden, desde ese único directorio de
@@ -171,5 +171,6 @@ demuestra independencia universal ni normalidad de Borel de π.
 - [ ] Reproducción independiente de los resultados por otro investigador.
 - [ ] Verificación de volumen/página/DOI exactos de cada referencia.
 - [ ] ORCID del autor (si aplica).
-- [ ] Publicación del repositorio en GitHub y asignación de DOI vía Zenodo.
+- [x] Publicación del repositorio en GitHub (`v2.0.0-rc.1`).
+- [ ] Asignación de DOI vía Zenodo.
 - [ ] Envío del manuscrito (arXiv y/o revista).
