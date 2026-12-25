@@ -1,8 +1,16 @@
 {
   "manifest": "MANIFEST_REPO.json",
-  "description": "SHA-256 manifest of every file in the pi-digit-dependencies repository (post fourth audit-response round: A-01..A-08 plus third-round minor fixes; A-09/A-10 after publication).",
-  "file_count": 80,
+  "description": "SHA-256 manifest of every file in the pi-digit-dependencies repository (post fourth audit-response round: A-01..A-08 plus third-round minor fixes; A-09..A-11 after publication).",
+  "file_count": 82,
   "files": {
+    ".gitattributes": {
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "size_bytes": 8
+    },
+    ".github/workflows/verify.yml": {
+      "sha256": "7c4b936e9d374d5c1d2ccde3a05ce21b5abdfc7dabddda9ffbd386421a396045",
+      "size_bytes": 469
+    },
     ".gitignore": {
       "sha256": "b67e78079c7ee8b324fe93558fa0c049ea6b9bd47b1f6abfefa51c30636ae369",
       "size_bytes": 556
@@ -12,12 +20,12 @@
       "size_bytes": 663
     },
     "LICENSE": {
-      "sha256": "f42c53336fe84284a602fd1e585517bb3c793354bcc43db395e2245963d4bda2",
-      "size_bytes": 1354
+      "sha256": "84f4e32e494196fc33cc0edaad913caa366ed4e2c3da43e320ad83008c3e29c7",
+      "size_bytes": 1072
     },
     "README.md": {
-      "sha256": "9270e92b8747f423f0ddaaca2e5723b5a777152ed64fddc07f44b8c3bfb4c36b",
-      "size_bytes": 10313
+      "sha256": "12a35ef5772a97fc98f310a83d91bad6ae45ad9c095bd6baf0be678c7504c856",
+      "size_bytes": 9524
     },
     "audits/external/PATH_MAPPING.md": {
       "sha256": "190a6520458865b44d3bf45d2785c1e8d6667a87e12baec7494b9c758a70ceec",
@@ -100,8 +108,8 @@
       "size_bytes": 16968
     },
     "reports/AUDIT_ADDENDUM_V2.md": {
-      "sha256": "e1c89765818f0dfa52ec49adb0567348e9fd6678fedb27d082da07b58ebd08fd",
-      "size_bytes": 30442
+      "sha256": "9f1bb60ec1bfae7b37dc843641ece5c71e9a464166d166d683653d8af20f6644",
+      "size_bytes": 31231
     },
     "reports/RESULTS_V2.md": {
       "sha256": "32ea7326c34c7444b49947e254cf2fd4d01a367777ab9ce055fcdfa2ce641d44",

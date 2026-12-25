@@ -1,0 +1,21 @@
+name: verify
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # hashes de MANIFEST_REPO.json y recálculo de T1-T5 a partir de los resultados archivados
+      - run: python audits/external/second_audit_pi.py .

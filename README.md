@@ -1,26 +1,32 @@
 # pi-digit-dependencies
 
 **Autor:** Manuel Sánchez · Independent Researcher, Spain
-**GitHub propuesto:** `Manuel-1312/pi-digit-dependencies`
-**Asistencia de IA:** ver declaración en `manuscript/DRAFT.md` (Claude:
-diseño, código, análisis estadístico; ChatGPT: auditoría independiente)
+**Asistencia de IA:** Claude (diseño, código, análisis estadístico) y ChatGPT
+(auditoría computacional). Detalle en `manuscript/DRAFT.md`. Ningún
+investigador humano ha revisado todavía el trabajo.
 
-# Dependencias posicionales en los primeros 10⁹ decimales de π
+## Dependencias posicionales en los primeros 10⁹ decimales de π
 
-Investigación retrospectiva v1.0 y protocolo prerregistrado v2.0 que
-busca dependencias estadísticas entre dígitos de π en posiciones
-relacionadas por transformaciones aritméticas de índice (cuadrática,
-cúbica, lineal, composición de la función de conteo de primos, e
+Investigación retrospectiva v1.0 y protocolo v2.0, fijado antes de leer los
+dígitos según el registro interno, que busca dependencias estadísticas
+entre dígitos de π en posiciones relacionadas por transformaciones
+aritméticas de índice (cuadrática, cúbica, lineal, composición de la función de conteo de primos, e
 interacción trivariada). Resultado: **ningún rechazo** en ninguno de los
 seis contrastes ensayados (T1–T6; T4 es una reproducción computacional, no
 una prueba independiente), con potencia estadística cuantificada y
-trazabilidad criptográfica de principio a fin.
+un hash SHA-256 de cada archivo.
+
+**Qué respalda el orden temporal de v2.0.** El protocolo y los resultados se
+publicaron juntos el 7 de diciembre de 2026, en el mismo commit. Los hashes
+prueban que el protocolo no ha cambiado desde que se archivó, pero no cuándo se
+escribió: no hay sello de tiempo de un tercero. Que se fijó antes de leer los
+dígitos lo afirma el autor.
 
 Ver `manuscript/DRAFT.md` para la redacción narrativa completa, o
 `reports/RESULTS_V2.md` / `results/v1/results_FINAL_ALL.json` para los
 resultados crudos. **Ver `reports/AUDIT_ADDENDUM_V2.md`** para las
 correcciones de descripción y reproducibilidad encontradas en las rondas
-de auditoría externa (ninguna corrección cambia los estadísticos,
+de auditoría computacional con IA (ninguna corrección cambia los estadísticos,
 p-valores o decisiones ya reportados). El repositorio es público en
 GitHub desde el 7 de diciembre de 2026 (versión `v2.0.0-rc.1`).
 
@@ -29,14 +35,14 @@ GitHub desde el 7 de diciembre de 2026 (versión `v2.0.0-rc.1`).
 ```
 .
 ├── reproduce.py                 # script maestro: ejecuta v1.0+v2.0 en orden desde un único directorio
-├── LICENSE                      # MIT por defecto (el autor puede cambiarla)
+├── LICENSE                      # MIT
 ├── CITATION.cff
 ├── .gitignore
 ├── requirements.txt
 ├── data/SOURCE.md                # fuente, hashes, instrucciones de descarga (no se vendoriza el .txt de 1GB)
 ├── preregistration/
 │   ├── PREREGISTRATION_V1.md     # reconstrucción retrospectiva del protocolo v1.0 (ver nota de honestidad dentro)
-│   └── PREREGISTRATION_V2.md     # prerregistro genuino, congelado antes de leer dígitos para T1-T6
+│   └── PREREGISTRATION_V2.md     # protocolo de T1-T6, fijado antes de leer los dígitos según el registro interno
 ├── src/
 │   ├── v1/                       # E1 (d_n vs d_{p_n}), E2 (rachas), 5 controles sintéticos
 │   └── v2/                       # diseño de índices T1-T6, calibración de potencia, IPF, discovery+validation,
@@ -146,31 +152,10 @@ demuestra independencia universal ni normalidad de Borel de π.
   externa; ver `reports/AUDIT_ADDENDUM_V2.md` A-08 para el detalle de por
   qué se rompió esa coincidencia y cómo se recuperó.
 
-## Plan de publicación
+## Pendiente
 
-- **GitHub** (`Manuel-1312/pi-digit-dependencies`): repositorio público,
-  código, historial de cambios, incidencias.
-- **Zenodo:** depósito permanente de la versión reproducible con DOI,
-  archivando automáticamente cada *release* de GitHub.
-- **arXiv:** preprint tras completar la revisión bibliográfica, sujeto a
-  sus requisitos de admisión.
-- **Revista candidata:** *Experimental Mathematics* (línea temática
-  afín, ya ha publicado trabajos sobre aleatoriedad de π) — a confirmar
-  tras evaluar el nivel de originalidad exigido.
-
-## Control final antes de publicar
-
-- [x] Experimentos v1.0 completados y reportados.
-- [x] Experimentos v2.0 completados y reportados.
-- [x] Sensibilidad estadística (potencia) cuantificada.
-- [x] Resultados negativos conservados íntegramente (sin selección post-hoc).
-- [x] Corrección por comparaciones múltiples (Holm–Bonferroni).
-- [x] Referencias bibliográficas iniciales localizadas (`manuscript/DRAFT.md`).
-- [ ] Revisión exhaustiva de originalidad (bibliografía completa, no solo preliminar).
-- [ ] Auditoría externa del repositorio completo (45+ archivos) por un tercero.
-- [ ] Reproducción independiente de los resultados por otro investigador.
-- [ ] Verificación de volumen/página/DOI exactos de cada referencia.
-- [ ] ORCID del autor (si aplica).
-- [x] Publicación del repositorio en GitHub (`v2.0.0-rc.1`).
-- [ ] Asignación de DOI vía Zenodo.
-- [ ] Envío del manuscrito (arXiv y/o revista).
+- Revisión científica por otra persona y reproducción independiente del
+  procesamiento completo de los 10⁹ dígitos.
+- Revisión bibliográfica completa de originalidad, y comprobación del
+  volumen, las páginas y el DOI de cada referencia.
+- Depósito con DOI en Zenodo y envío del manuscrito a arXiv o a una revista.
