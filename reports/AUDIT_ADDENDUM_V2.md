@@ -479,6 +479,22 @@ de los cinco contrastes confirmatorios, la cifra correcta es 0,026%.
 
 ---
 
+## A-11 (importante): el README presentaba v2.0 como "prerregistro genuino"
+
+**Hallazgo:** `README.md` llamaba a `PREREGISTRATION_V2.md` "prerregistro
+genuino, congelado antes de leer dígitos". Un lector no puede comprobarlo:
+el protocolo y los resultados se publicaron por primera vez en el mismo
+commit (`ac8757d`, 7 de diciembre de 2026) y no hay sello de tiempo de un
+tercero. `manuscript/DRAFT.md` ya lo advertía; el README no.
+
+**Acción tomada:** el README dice ahora qué prueban los hashes y qué
+depende de la palabra del autor. También se quitaron del README el plan de
+publicación y la lista de control internos (lo pendiente queda en su
+sección "Pendiente"), y de `LICENSE` una nota ajena al texto MIT. No
+cambia ningún protocolo, dato, estadístico ni resultado.
+
+---
+
 ## Bibliografía — correcciones confirmadas por auditoría externa
 
 Ver `manuscript/DRAFT.md`, sección de Referencias, ya actualizada con:
